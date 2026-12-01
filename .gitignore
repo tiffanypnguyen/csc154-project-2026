@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+keys/server_private.pem
+keys/test_priv.pem
+dns-security-sim-submission.zip
+.DS_Store
